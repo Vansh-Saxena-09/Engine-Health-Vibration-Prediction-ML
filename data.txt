@@ -1,0 +1,5 @@
+flask
+numpy
+pandas
+scikit-learn
+gunicornCommit at 2025-12-13T12:38:45.172276
